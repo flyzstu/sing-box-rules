@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "snk-corp.info",
+        "snkesports.com",
+        "snkplaymore.info",
+        "snk-corp.co.jp"
+      ],
+      "domain_suffix": [
+        ".snk-corp.info",
+        ".snkesports.com",
+        ".snkplaymore.info",
+        ".snk-corp.co.jp"
+      ]
+    }
+  ]
+}
