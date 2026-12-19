@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "isiknowledge.com",
+        "newisiknowledge.com"
+      ],
+      "domain_suffix": [
+        ".isiknowledge.com",
+        ".newisiknowledge.com"
+      ]
+    }
+  ]
+}

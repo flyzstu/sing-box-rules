@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "kingkong.com.tw",
+        "kingkongapp.com"
+      ],
+      "domain_suffix": [
+        ".kingkong.com.tw",
+        ".kingkongapp.com"
+      ]
+    }
+  ]
+}

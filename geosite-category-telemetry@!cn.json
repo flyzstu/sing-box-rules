@@ -1,0 +1,9 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": "htrace.wetvinfo.com",
+      "domain_suffix": ".htrace.wetvinfo.com"
+    }
+  ]
+}
