@@ -1,0 +1,9 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": "zh.okaapps.com",
+      "domain_suffix": ".zh.okaapps.com"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "okko.sport",
+        "okko.tv",
+        "okkoapi.tv",
+        "playfamily.ru"
+      ],
+      "domain_suffix": [
+        ".okko.sport",
+        ".okko.tv",
+        ".okkoapi.tv",
+        ".playfamily.ru"
+      ]
+    }
+  ]
+}

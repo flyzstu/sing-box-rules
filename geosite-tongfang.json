@@ -1,0 +1,17 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mechrevo.com",
+        "thtf.com.cn",
+        "tongfangpc.com"
+      ],
+      "domain_suffix": [
+        ".mechrevo.com",
+        ".thtf.com.cn",
+        ".tongfangpc.com"
+      ]
+    }
+  ]
+}

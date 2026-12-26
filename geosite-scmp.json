@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "i-scmp.com",
+        "scmp.com"
+      ],
+      "domain_suffix": [
+        ".i-scmp.com",
+        ".scmp.com"
+      ]
+    }
+  ]
+}
